@@ -5,7 +5,7 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "the-engineer-db"
-database_id = "PASTE-THE-DATABASE-ID-HERE"
+database_id = "e5302ba7-366e-4345-9d3a-8302c25c5e7c"
 
 [vars]
 ADMIN_EMAIL = "admin@theengineer.local"
