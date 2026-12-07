@@ -1,0 +1,12 @@
+name = "the-engineer"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "the-engineer-db"
+database_id = "PASTE-THE-DATABASE-ID-HERE"
+
+[vars]
+ADMIN_EMAIL = "admin@theengineer.local"
+ADMIN_NAME = "صاحب المنصة"

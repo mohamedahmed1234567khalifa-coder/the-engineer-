@@ -1,0 +1,7 @@
+{
+  "name": "the-engineer",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
